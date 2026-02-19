@@ -193,7 +193,7 @@ Go to [http://localhost:8000](http://localhost:8000) to see real time logs along
 
 ### Understanding the Log Data
 
-The log data provide insight into how the `spot` agent makes sense of its environment and decides on its next actions.
+The log data provides insight into how the `spot` agent makes sense of its environment and decides on its next actions.
 
   - First, it detects a person using vision.
   - Communicates with an external AI API for response generation.
@@ -245,4 +245,4 @@ If you configure a custom agent, replace `<agent_name>` with your agent and run 
 uv run src/run.py <agent_name>
 ```
 
-To get started with development, refer [here](../developer_cookbook/introduction.md)
+To get started with development, see [here](../developer_cookbook/introduction.md)
